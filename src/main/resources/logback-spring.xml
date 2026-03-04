@@ -9,7 +9,7 @@
     </appender>
 
     <!-- 파일 로그 패턴 설정 -->
-    <!-- 로그를 파일로 저장하고 싶다면 주석을 해제하세요. (Day 8 실습에서 다룰 예정입니다.) -->
+    <!-- 로그를 파일로 저장하고 싶다면 주석을 해제하세요. -->
     <!--
     <appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
         <file>logs/application.log</file>
